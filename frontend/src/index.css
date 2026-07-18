@@ -1,0 +1,14 @@
+/* @import "tailwindcss"; */
+
+@import "tailwindcss";
+
+body {
+  background: #000000;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
